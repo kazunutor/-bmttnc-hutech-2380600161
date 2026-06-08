@@ -99,7 +99,7 @@
     <item>
      <widget class="QLabel" name="label_author">
       <property name="text">
-       <string>Phạm Anh Duy - 2380600371</string>
+       <string>Nguyễn Ngọc Bảo - 2380600161</string>
       </property>
       <property name="alignment">
        <set>Qt::AlignCenter</set>

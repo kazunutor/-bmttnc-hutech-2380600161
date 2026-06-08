@@ -99,7 +99,7 @@
     <item>
      <widget class="QLabel" name="label_author">
       <property name="text">
-       <string>Phạm Anh Duy - 2380600371</string>
+       <string>Nguyễn Ngọc Bảo - 2380600161</string>
       </property>
       <property name="alignment">
        <set>Qt::AlignCenter</set>
@@ -108,11 +108,11 @@
     </item>
     <item>
      <layout class="QGridLayout" name="gridLayout">
-      <property name="verticalSpacing">
-       <number>10</number>
-      </property>
       <property name="horizontalSpacing">
        <number>15</number>
+      </property>
+      <property name="verticalSpacing">
+       <number>10</number>
       </property>
       <item row="0" column="0">
        <widget class="QLabel" name="label_plain">
@@ -201,7 +201,7 @@
      <x>0</x>
      <y>0</y>
      <width>500</width>
-     <height>22</height>
+     <height>21</height>
     </rect>
    </property>
   </widget>
